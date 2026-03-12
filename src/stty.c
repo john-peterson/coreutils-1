@@ -1288,6 +1288,7 @@ main (int argc, char **argv)
 {
   /* Initialize to all zeroes so there is no risk memeq will report a
      spurious difference in an uninitialized portion of the structure.  */
+  printf("start\n");
   static struct termios mode;
 
   enum output_type output_type;
@@ -1306,6 +1307,7 @@ main (int argc, char **argv)
   setlocale (LC_ALL, "");
   bindtextdomain (PACKAGE, LOCALEDIR);
   textdomain (PACKAGE);
+  printf("2\n");
 
   atexit (close_stdout);
 
